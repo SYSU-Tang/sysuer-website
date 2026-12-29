@@ -31,40 +31,7 @@
       ]
     },
     {
-      "id": "2026-12-maintenance",
-      "title": "教务系统今晚维护",
-      "title_en": "Academic System Maintenance Tonight",
-      "content": "**2026-12-28 23:00 至次日 02:00** 教务系统例行维护，期间课表与成绩查询可能暂不可用。",
-      "content_en": "The academic system will undergo maintenance from **23:00 to 02:00** tonight.",
-      "level": "warning",
-      "priority": 10,
-      "minVersion": 1900,
-      "maxVersion": 9999,
-      "startTime": "2026-12-28 20:00",
-      "endTime": "2026-12-29 02:00",
-      "actions": [
-        {
-          "type": "view",
-          "url": "https://jwxt.sysu.edu.cn/",
-          "label": "教务官网",
-          "label_en": "JWXT"
-        },
-        {
-          "type": "route",
-          "target": "course_schedule",
-          "label": "查看课表",
-          "label_en": "Schedule"
-        },
-        {
-          "type": "share",
-          "target": "提醒：今晚 23:00-02:00 教务系统维护，请提前查看课表。",
-          "label": "分享提醒",
-          "label_en": "Share"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-legacy-single",
+      "id": "2026-12-pjxt",
       "title": "关于期末评教的通知",
       "url": "https://pjxt.sysu.edu.cn/",
       "actionText": "立即查看",

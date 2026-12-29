@@ -1,6 +1,37 @@
 {
   "notices": [
     {
+      "id": "2026-12-update-243-beta",
+      "title": "发现测试版 2.4.3-beta",
+      "title_en": "New Beta 2.4.3-beta Available",
+      "content": "服务页新增**四种主题原生风格**、**分类/字母排序**与**五种布局切换**及快速滑动条；体育场馆面包屑与多个 `Design` 组件升级为原生实现；通知条支持完整标题与单行 Markdown 预览；修复 COUI 圆环进度条与搜索栏右侧按钮问题。",
+      "content_en": "Added **native theme styles**, **category/A–Z sorting**, **5 layout modes**, and a fast-scroll index bar to Services; upgraded `Design` components & Gym breadcrumbs to native widgets; full notice title with 1-line Markdown preview; fixed COUI circular progress & search bar trailing actions.",
+      "level": "info",
+      "priority": 22,
+      "beta": true,
+      "maxVersion": 1947,
+      "actions": [
+        {
+          "type": "update",
+          "label": "前往更新",
+          "label_en": "Update Page"
+        },
+        {
+          "type": "download",
+          "url": "https://github.com/SYSU-Tang/Sysuer/releases/download/2.4.3-beta/app-release.apk",
+          "fileName": "Sysuer-2.4.3-beta.apk",
+          "label": "下载测试版 APK",
+          "label_en": "Download Beta APK"
+        },
+        {
+          "type": "external",
+          "url": "https://github.com/SYSU-Tang/Sysuer/releases/tag/2.4.3-beta",
+          "label": "浏览器查看",
+          "label_en": "Open Release"
+        }
+      ]
+    },
+    {
       "id": "2026-12-update-241",
       "title": "发现新版本 2.4.1",
       "title_en": "New Version 2.4.1 Available",

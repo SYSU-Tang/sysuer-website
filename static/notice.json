@@ -31,13 +31,79 @@
       ]
     },
     {
-      "id": "2026-12-pjxt",
-      "title": "关于期末评教的通知",
-      "url": "https://pjxt.sysu.edu.cn/",
-      "actionText": "立即查看",
-      "actionText_en": "View",
-      "level": "info",
-      "priority": 1
+      "id": "2026-12-evaluation-deadline",
+      "title": "本学期学生评教将于 1 月 3 日截止",
+      "title_en": "Course Evaluation Deadline: Jan 3",
+      "content": "本学期学生评教将于 **1 月 3 日（本周日）17:00** 截止，请留意企微未完成提醒并及时完成。请认真、客观填写，特别注意问卷选项顺序；评教一旦提交无法退回或修改，未完成将影响本学期成绩查询且无法补评。",
+      "content_en": "Course evaluation closes on **Jan 3 at 17:00**. Please read options carefully before submitting—submissions cannot be modified or undone, and incomplete evaluations will affect grade viewing with no make-up window.",
+      "level": "warning",
+      "priority": 18,
+      "endTime": "2027-01-03 17:00",
+      "actions": [
+        {
+          "type": "route",
+          "target": "evaluation",
+          "label": "立即评教",
+          "label_en": "Evaluate"
+        },
+        {
+          "type": "view",
+          "url": "https://pjxt.sysu.edu.cn/",
+          "label": "评教网页版",
+          "label_en": "Web Portal"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-new-year-leave-return",
+      "title": "元旦假期去向登记与返校报到提醒",
+      "title_en": "New Year Holiday Registration & Check-in",
+      "content": "请同学们于 **12 月 31 日 13:00** 前完成元旦假期去向登记，并于 **1 月 4 日 13:00** 前完成在校报到。",
+      "content_en": "Please submit your New Year holiday destination before **Dec 31 13:00** and complete campus check-in before **Jan 4 13:00**.",
+      "level": "warning",
+      "priority": 15,
+      "endTime": "2027-01-04 13:00",
+      "actions": [
+        {
+          "type": "route",
+          "target": "leave_return_registration",
+          "label": "去向登记",
+          "label_en": "Register"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-maintenance",
+      "title": "教务系统今晚维护",
+      "title_en": "Academic System Maintenance Tonight",
+      "content": "**2026-12-28 23:00 至次日 02:00** 教务系统例行维护，期间课表与成绩查询可能暂不可用。",
+      "content_en": "The academic system will undergo maintenance from **23:00 to 02:00** tonight.",
+      "level": "warning",
+      "priority": 10,
+      "minVersion": 1900,
+      "maxVersion": 9999,
+      "startTime": "2026-12-28 20:00",
+      "endTime": "2026-12-29 02:00",
+      "actions": [
+        {
+          "type": "view",
+          "url": "https://jwxt.sysu.edu.cn/",
+          "label": "教务官网",
+          "label_en": "JWXT"
+        },
+        {
+          "type": "route",
+          "target": "course_schedule",
+          "label": "查看课表",
+          "label_en": "Schedule"
+        },
+        {
+          "type": "share",
+          "target": "提醒：今晚 23:00-02:00 教务系统维护，请提前查看课表。",
+          "label": "分享提醒",
+          "label_en": "Share"
+        }
+      ]
     }
   ]
 }

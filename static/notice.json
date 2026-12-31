@@ -1,45 +1,33 @@
 {
   "notices": [
     {
-      "id": "2026-12-update-243-beta",
-      "title": "发现测试版 2.4.3-beta",
-      "title_en": "New Beta 2.4.3-beta Available",
-      "content": "服务页新增**四种主题原生风格**、**分类/字母排序**与**五种布局切换**及快速滑动条；体育场馆面包屑与多个 `Design` 组件升级为原生实现；通知条支持完整标题与单行 Markdown 预览；修复 COUI 圆环进度条与搜索栏右侧按钮问题。",
-      "content_en": "Added **native theme styles**, **category/A–Z sorting**, **5 layout modes**, and a fast-scroll index bar to Services; upgraded `Design` components & Gym breadcrumbs to native widgets; full notice title with 1-line Markdown preview; fixed COUI circular progress & search bar trailing actions.",
+      "id": "2027-01-new-year-day",
+      "title": "元旦快乐 🎉",
+      "title_en": "Happy New Year 2027 🎉",
+      "content": "祝各位同学 **2027年 元旦快乐**！新的一年学业进步、平安顺遂。",
+      "content_en": "Wishing everyone a **Happy New Year 2027**! Best wishes for the year ahead—and don't forget to finish course evaluations and holiday check-in on time.",
       "level": "info",
-      "priority": 22,
-      "beta": true,
-      "maxVersion": 1947,
+      "priority": 30,
+      "startTime": "2027-01-01 00:00",
+      "endTime": "2027-01-03 23:59",
       "actions": [
         {
-          "type": "update",
-          "label": "前往更新",
-          "label_en": "Update Page"
-        },
-        {
-          "type": "download",
-          "url": "https://github.com/SYSU-Tang/Sysuer/releases/download/2.4.3-beta/app-release.apk",
-          "fileName": "Sysuer-2.4.3-beta.apk",
-          "label": "下载测试版 APK",
-          "label_en": "Download Beta APK"
-        },
-        {
-          "type": "external",
-          "url": "https://github.com/SYSU-Tang/Sysuer/releases/tag/2.4.3-beta",
-          "label": "浏览器查看",
-          "label_en": "Open Release"
+          "type": "share",
+          "target": "祝你 2027年 元旦快乐，新年平安顺遂！",
+          "label": "分享祝福",
+          "label_en": "Share Wishes"
         }
       ]
     },
     {
-      "id": "2026-12-update-241",
-      "title": "发现新版本 2.4.1",
-      "title_en": "New Version 2.4.1 Available",
-      "content": "新增远程通知路由支持，支持从通知栏一键跳转元旦假期去向登记与返校报到页面。",
-      "content_en": "Added notice route support for jumping directly to the holiday destination registration page.",
+      "id": "2027-01-update-250",
+      "title": "发现新版本 2.5.0",
+      "title_en": "New Version 2.5.0 Available",
+      "content": "长列表统一接入**快速滚动条**（COUI 使用原生 `COUIScrollBar` / `PullToRefresh`）与**下拉刷新**，剩余 3 项时提前分页加载；服务页支持**多栏与表格宽度自适应**；离返校登记、评教、校园网与水电费操作返回自动刷新；HTTP 请求适配应用语言；统一小组件调度器；修复启动闪退、教务锁定状态、COUI 弹窗遮挡、浏览器长按菜单定位/闪烁与 HyperOS 3 无小白条底栏间距等问题。",
+      "content_en": "Added **fast scrollbars** (native COUI `COUIScrollBar` & `PullToRefresh`) and **pull-to-refresh** across long lists with prefetch at 3 remaining items; **adaptive multi-column & grid layouts** in Services; auto-refresh after actions in holiday registration, evaluation, campus network & utilities; `Accept-Language` adaptation for HTTP requests; unified widget update scheduler; fixed startup crash, locked JWXT `UiState.Error`, COUI dialog overlap, browser long-press menu positioning/flicker, and HyperOS 3 bottom bar inset.",
       "level": "info",
-      "priority": 20,
-      "maxVersion": 1946,
+      "priority": 25,
+      "maxVersion": 1948,
       "actions": [
         {
           "type": "update",
@@ -49,7 +37,7 @@
         {
           "type": "download",
           "url": "https://github.com/SYSU-Tang/Sysuer/releases/latest/download/app-release.apk",
-          "fileName": "Sysuer-2.4.1.apk",
+          "fileName": "Sysuer-2.5.0.apk",
           "label": "直接下载 APK",
           "label_en": "Download APK"
         },

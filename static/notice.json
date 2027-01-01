@@ -20,6 +20,37 @@
       ]
     },
     {
+      "id": "2027-01-update-251-beta",
+      "title": "发现测试版 2.5.1-beta",
+      "title_en": "New Beta 2.5.1-beta Available",
+      "content": "开发者模式新增**本地 MCP 服务**（`127.0.0.1` + 前台服务托管）并升级至 **Schema 3.0.0**（171 个端点，含参数位置/格式/可选值/上游来源，精简 `list` 返回）；`SysuerCli` 补充外部端点、WebVPN 回滚与断连重试；重设计 **4 款主题自适应桌面小组件**；切换语言无需 `recreate()`；修复日历农历溢出闪退与 Miuix `MenuPreference` 弹窗问题。",
+      "content_en": "Added **local MCP server** in Developer Mode (`127.0.0.1` with foreground service) and upgraded to **Schema 3.0.0** (171 endpoints with parameter locations/formats/enums/sources and minimal `list` output); added `external` endpoint support, WebVPN fallback rollback & connection-abort retry in `SysuerCli`; redesigned **4 adaptive home-screen widgets**; seamless language switching without `recreate()`; fixed calendar lunar overflow crash and Miuix `MenuPreference` popup.",
+      "level": "info",
+      "priority": 28,
+      "beta": true,
+      "maxVersion": 1949,
+      "actions": [
+        {
+          "type": "update",
+          "label": "前往更新",
+          "label_en": "Update Page"
+        },
+        {
+          "type": "download",
+          "url": "https://github.com/SYSU-Tang/Sysuer/releases/download/2.5.1-beta/app-release.apk",
+          "fileName": "Sysuer-2.5.1-beta.apk",
+          "label": "下载测试版 APK",
+          "label_en": "Download Beta APK"
+        },
+        {
+          "type": "external",
+          "url": "https://github.com/SYSU-Tang/Sysuer/releases/tag/2.5.1-beta",
+          "label": "浏览器查看",
+          "label_en": "Open Release"
+        }
+      ]
+    },
+    {
       "id": "2027-01-update-250",
       "title": "发现新版本 2.5.0",
       "title_en": "New Version 2.5.0 Available",

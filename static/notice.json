@@ -20,45 +20,14 @@
       ]
     },
     {
-      "id": "2027-01-update-251-beta",
-      "title": "发现测试版 2.5.1-beta",
-      "title_en": "New Beta 2.5.1-beta Available",
-      "content": "开发者模式新增**本地 MCP 服务**（`127.0.0.1` + 前台服务托管）并升级至 **Schema 3.0.0**（171 个端点，含参数位置/格式/可选值/上游来源，精简 `list` 返回）；`SysuerCli` 补充外部端点、WebVPN 回滚与断连重试；重设计 **4 款主题自适应桌面小组件**；切换语言无需 `recreate()`；修复日历农历溢出闪退与 Miuix `MenuPreference` 弹窗问题。",
-      "content_en": "Added **local MCP server** in Developer Mode (`127.0.0.1` with foreground service) and upgraded to **Schema 3.0.0** (171 endpoints with parameter locations/formats/enums/sources and minimal `list` output); added `external` endpoint support, WebVPN fallback rollback & connection-abort retry in `SysuerCli`; redesigned **4 adaptive home-screen widgets**; seamless language switching without `recreate()`; fixed calendar lunar overflow crash and Miuix `MenuPreference` popup.",
-      "level": "info",
-      "priority": 28,
-      "beta": true,
-      "maxVersion": 1949,
-      "actions": [
-        {
-          "type": "update",
-          "label": "前往更新",
-          "label_en": "Update Page"
-        },
-        {
-          "type": "download",
-          "url": "https://github.com/SYSU-Tang/Sysuer/releases/download/2.5.1-beta/app-release.apk",
-          "fileName": "Sysuer-2.5.1-beta.apk",
-          "label": "下载测试版 APK",
-          "label_en": "Download Beta APK"
-        },
-        {
-          "type": "external",
-          "url": "https://github.com/SYSU-Tang/Sysuer/releases/tag/2.5.1-beta",
-          "label": "浏览器查看",
-          "label_en": "Open Release"
-        }
-      ]
-    },
-    {
-      "id": "2027-01-update-250",
-      "title": "发现新版本 2.5.0",
-      "title_en": "New Version 2.5.0 Available",
-      "content": "长列表统一接入**快速滚动条**（COUI 使用原生 `COUIScrollBar` / `PullToRefresh`）与**下拉刷新**，剩余 3 项时提前分页加载；服务页支持**多栏与表格宽度自适应**；离返校登记、评教、校园网与水电费操作返回自动刷新；HTTP 请求适配应用语言；统一小组件调度器；修复启动闪退、教务锁定状态、COUI 弹窗遮挡、浏览器长按菜单定位/闪烁与 HyperOS 3 无小白条底栏间距等问题。",
-      "content_en": "Added **fast scrollbars** (native COUI `COUIScrollBar` & `PullToRefresh`) and **pull-to-refresh** across long lists with prefetch at 3 remaining items; **adaptive multi-column & grid layouts** in Services; auto-refresh after actions in holiday registration, evaluation, campus network & utilities; `Accept-Language` adaptation for HTTP requests; unified widget update scheduler; fixed startup crash, locked JWXT `UiState.Error`, COUI dialog overlap, browser long-press menu positioning/flicker, and HyperOS 3 bottom bar inset.",
+      "id": "2027-01-update-260",
+      "title": "发现新版本 2.6.0",
+      "title_en": "New Version 2.6.0 Available",
+      "content": "新增**课堂派完整复刻**与**雨课堂课程详情全面升级**（纯 Compose 原生渲染作业/试卷，解决无法上滑/闪退/白底）；开发者模式新增**本地 MCP 服务**并更新至 **214 个端点**（Schema 3.0.0）；重设计 **4 款主题自适应桌面小组件**；支持 Cookie 同步到浏览器、语言切换无需 `recreate()`；修复服务页返回滚动回顶、`explore.sysu.edu.cn` 浏览器白屏、日历农历溢出闪退及 Miuix `MenuPreference` 问题。",
+      "content_en": "Added full **Ketangpai** support and major **Rain Classroom** upgrades (100% native Compose homework/exam rendering fixing scroll/crash/white background); added **local MCP server** in Developer Mode (214 endpoints, Schema 3.0.0); redesigned **4 adaptive widgets**; cookie sync to browser & seamless language switching without `recreate()`; fixed Services scroll reset, `explore.sysu.edu.cn` blank page, lunar calendar crash, and Miuix `MenuPreference` popup.",
       "level": "info",
       "priority": 25,
-      "maxVersion": 1948,
+      "maxVersion": 1950,
       "actions": [
         {
           "type": "update",
@@ -68,7 +37,7 @@
         {
           "type": "download",
           "url": "https://github.com/SYSU-Tang/Sysuer/releases/latest/download/app-release.apk",
-          "fileName": "Sysuer-2.5.0.apk",
+          "fileName": "Sysuer-2.6.0.apk",
           "label": "直接下载 APK",
           "label_en": "Download APK"
         },

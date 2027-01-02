@@ -20,6 +20,37 @@
       ]
     },
     {
+      "id": "2027-01-update-261-beta",
+      "title": "发现测试版 2.6.1-beta",
+      "title_en": "New Beta 2.6.1-beta Available",
+      "content": "重构**统一作业页**（分主机展示、**全部/未过期/已过期**筛选、课程选择弹窗），修复**课堂派/雨课堂作业未列出**；课堂派新增**学情分析**板块并修复考勤/成绩加载；应用内更新新增 **SHA-256 校验**、下载进度条与本地安装包检测；新增 `cookie-sync.user.js` 并改为登录页 Snackbar 按需同步 Cookie。",
+      "content_en": "Revamped the **unified Homework page** (grouped by host, **All / Active / Overdue** filter, course picker dialogs) and fixed missing **Ketangpai & Rain Classroom** homework; added **Learning Analytics** and fixed attendance/grades in Ketangpai; added **SHA-256 verification** & download progress in in-app updates; added `cookie-sync.user.js` with on-demand login-page Cookie sync prompt.",
+      "level": "info",
+      "priority": 28,
+      "beta": true,
+      "maxVersion": 1951,
+      "actions": [
+        {
+          "type": "update",
+          "label": "前往更新",
+          "label_en": "Update Page"
+        },
+        {
+          "type": "download",
+          "url": "https://github.com/SYSU-Tang/Sysuer/releases/download/2.6.1-beta/app-release.apk",
+          "fileName": "Sysuer-2.6.1-beta.apk",
+          "label": "下载测试版 APK",
+          "label_en": "Download Beta APK"
+        },
+        {
+          "type": "external",
+          "url": "https://github.com/SYSU-Tang/Sysuer/releases/tag/2.6.1-beta",
+          "label": "浏览器查看",
+          "label_en": "Open Release"
+        }
+      ]
+    },
+    {
       "id": "2027-01-update-260",
       "title": "发现新版本 2.6.0",
       "title_en": "New Version 2.6.0 Available",
